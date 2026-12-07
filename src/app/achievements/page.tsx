@@ -24,14 +24,25 @@ const Achievements = () => {
       image: ""
     },
     {
-      title: "Problem Solving Mastery",
-      organization: "LeetCode",
+      title: "Problem Solving Practice",
+      organization: "LeetCode, GeeksforGeeks & HackerRank",
       icon: <CpuChipIcon className="w-5 h-5" />,
       color: "text-blue-theme",
       bgColor: "bg-boxes",
       borderColor: "border-blue-theme/30",
-      description: "Successfully solved 100+ algorithmic and data structure problems on LeetCode, optimizing time and space complexities.",
-      period: "Ongoing",
+      description: "Solved 400+ problems across LeetCode, GeeksforGeeks and HackerRank, practicing data structures, algorithms and complexity-aware solutions.",
+      period: "Oct 2025",
+      platforms: ["LeetCode", "GeeksforGeeks", "HackerRank"]
+    },
+    {
+      title: "LeetCode Contest Rating",
+      organization: "LeetCode",
+      icon: <TrophyIcon className="w-5 h-5" />,
+      color: "text-blue-theme",
+      bgColor: "bg-boxes",
+      borderColor: "border-blue-theme/30",
+      description: "Reached a peak contest rating of 1458.",
+      period: "Aug 2025",
       platforms: ["LeetCode"]
     }
   ];
