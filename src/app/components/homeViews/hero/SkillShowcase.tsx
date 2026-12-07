@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import React from "react";
 
 const SkillShowcase = () => {
-  const skills = ["Website Development", "Management", "UI/UX", "Accessibility", "SEO", "Leadership", "Communication", "Problem Solving"];
+  const skills = ["React.js", "Redux Toolkit", "Node.js", "Express.js", "MongoDB", "MySQL", "JavaScript", "Python", "Java", "REST APIs", "JWT", "Mistral AI"];
 
   return (
     <div className="overflow-hidden whitespace-nowrap flex items-center border border-blue-theme/20 max-w-full md:max-w-lg rounded-2xl py-4 px-6 bg-boxes/5 backdrop-blur-sm">
