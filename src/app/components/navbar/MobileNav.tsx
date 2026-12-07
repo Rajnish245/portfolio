@@ -47,7 +47,7 @@ const MobileNav = ({ isMobileOpen, handleToggle }) => {
           </div>
           <ul className='flex gap-6 text-sm'>
             <li>
-              <a href="https://www.linkedin.com/in/rajnish-kumar-3130542b5" className='text-white/70 hover:text-cyan-400 transition-colors duration-300 relative group'>
+              <a href="https://www.linkedin.com/in/rajnishkumar" className='text-white/70 hover:text-cyan-400 transition-colors duration-300 relative group'>
                 LinkedIn
                 <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-cyan-400 group-hover:w-full transition-all duration-300"></span>
               </a>
