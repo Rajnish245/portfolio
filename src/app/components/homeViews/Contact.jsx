@@ -11,7 +11,7 @@ const Contact = () => {
 
     const handleCopy = async () => {
         try {
-            await navigator.clipboard.writeText("rajnishkumar@gmail.com");
+            await navigator.clipboard.writeText("rajnish1932003@gmail.com");
             setIsCopied(true);
         } catch (err) {
             console.error("Failed to copy: ", err);
@@ -116,7 +116,7 @@ const Contact = () => {
                             </div>
                             <MagneticWrapper>
                                 <a
-                                    href="https://www.linkedin.com/in/rajnish-kumar-3130542b5/"
+                                    href="https://www.linkedin.com/in/rajnishkumar"
                                     target="_blank"
                                     className="w-full py-4 rounded-xl border border-cyan-theme/30 text-cyan-theme text-[10px] font-bold uppercase tracking-widest hover:bg-cyan-theme hover:text-white transition-all text-center block"
                                 >
