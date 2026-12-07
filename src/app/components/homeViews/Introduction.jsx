@@ -110,8 +110,8 @@ const Introduction = () => {
                   <div className="space-y-2">
                     <p><span className="text-blue-accent/80 italic font-medium">const</span> <span className="text-white">developer</span> = <span className="text-blue-theme">{`{`}</span></p>
                     <p className="pl-6"><span className="text-white/80">name:</span> <span className="text-cyan-theme shadow-sm shadow-cyan-theme/10">'Rajnish Kumar'</span>,</p>
-                    <p className="pl-6"><span className="text-white/80">role:</span> <span className="text-cyan-theme">'Full Stack Alchemist'</span>,</p>
-                    <p className="pl-6"><span className="text-white/80">playground:</span> <span className="text-blue-theme">['MERN', 'AI', 'UI/UX']</span>,</p>
+                    <p className="pl-6"><span className="text-white/80">role:</span> <span className="text-cyan-theme">'Full Stack Developer'</span>,</p>
+                    <p className="pl-6"><span className="text-white/80">playground:</span> <span className="text-blue-theme">['React', 'Node.js', 'Express', 'MongoDB', 'AI']</span>,</p>
                     <p className="pl-6"><span className="text-white/80">philosophy:</span> <span className="text-cyan-theme">'Design for the user, build for the future'</span>,</p>
                     <p className="pl-6"><span className="text-white/80">status:</span> <span className="text-blue-accent/80">'Ready to Build'</span>,</p>
                     <p className="pl-6"><span className="text-white/80 font-medium">commit:</span> <span className="text-blue-theme">(code)</span> <span className="text-white">=&gt;{` {`}</span></p>
