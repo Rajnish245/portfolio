@@ -25,7 +25,7 @@ const Certificates = () => {
             issuer: "CSE PATHSALA",
             id: "",
             link: "https://docs.google.com/document/d/1-mZPFqWm4b6DnOV8CB4KO1oi_nKDjZ-IH-QoNVTY-Es/edit?tab=t.0",
-            date: "Jul'24",
+            date: "Jul'25",
             icon: <AcademicCapIcon className="w-6 h-6" />,
             color: "from-blue-theme to-cyan-theme",
             image: "/cpp-cert.jpg"
@@ -33,6 +33,15 @@ const Certificates = () => {
     ];
 
     const certificates = [
+        {
+            title: "Cloud Computing",
+            issuer: "NPTEL – IIT Kharagpur",
+            id: "",
+            date: "Apr'26",
+            icon: <AcademicCapIcon className="w-6 h-6" />,
+            color: "from-blue-theme to-cyan-theme",
+            image: "/nptel.png"
+        },
         {
             title: "API Beginner",
             issuer: "Postman",
@@ -234,16 +243,18 @@ const Certificates = () => {
                                                     {cert.date}
                                                 </span>
                                             )}
-                                            <MagneticWrapper>
-                                                <a 
-                                                    href={cert.link}
-                                                    target="_blank"
-                                                    rel="noopener noreferrer"
-                                                    className="px-6 py-2 bg-gradient-to-r from-blue-theme to-cyan-theme text-white rounded-xl font-bold uppercase tracking-wider text-[10px] hover:translate-x-2 transition-all duration-500 inline-block focus:outline-none focus:ring-2 focus:ring-cyan-theme"
-                                                >
-                                                    SHOW CERTIFICATE
-                                                </a>
-                                            </MagneticWrapper>
+                                            {cert.link && (
+                                                <MagneticWrapper>
+                                                    <a
+                                                        href={cert.link}
+                                                        target="_blank"
+                                                        rel="noopener noreferrer"
+                                                        className="px-6 py-2 bg-gradient-to-r from-blue-theme to-cyan-theme text-white rounded-xl font-bold uppercase tracking-wider text-[10px] hover:translate-x-2 transition-all duration-500 inline-block focus:outline-none focus:ring-2 focus:ring-cyan-theme"
+                                                    >
+                                                        SHOW CERTIFICATE
+                                                    </a>
+                                                </MagneticWrapper>
+                                            )}
                                         </div>
                                     </div>
                                 </div>
