@@ -30,6 +30,7 @@ export const projects = [
         description: "Full-stack Kanban task manager with secure authentication, per-user boards, drag-and-drop task management and AI-powered task breakdown.",
         fullDescription: "Users can create and manage boards and tasks, move tasks between Kanban columns with optimistic Redux updates and automatic rollback on API failure, and search or filter tasks. The Mistral AI integration turns a goal into 4–6 editable subtasks that users can add as real tasks. Authentication uses JWT, passwords are hashed, and API requests are rate-limited.",
         roleImpact: "Designed and built the React/Vite client and Express API with MongoDB persistence. Implemented JWT-protected routes, per-user data isolation, task and board CRUD, optimistic drag-and-drop updates with rollback, debounced search and priority filtering, and server-side Mistral AI task breakdown. The AI-generated suggestions remain editable before being saved as regular tasks.",
+        liveHref: "https://client-nine-gamma-37.vercel.app",
         codeHref: "https://github.com/Rajnish245/taskflow"
     }
 ];
