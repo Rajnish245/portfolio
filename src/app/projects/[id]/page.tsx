@@ -99,7 +99,7 @@ const ProjectDetail = () => {
                         >
                             <h3 className="text-2xl font-serif font-bold text-white mb-8">Role & Impact</h3>
                             <p className="text-white/40 leading-loose">
-                                As the lead developer on this project, I focused on creating a seamless user experience that balances complex technical requirements with intuitive design. The result is a platform that scales efficiently while maintaining high performance and accessibility for all users.
+                                {project.roleImpact || "Focused on building a seamless user experience while balancing the project's technical requirements with maintainable implementation."}
                             </p>
                         </motion.div>
                     </div>
